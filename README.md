@@ -1,36 +1,130 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Shivam Singh Portfolio
 
-## Getting Started
+A modern and responsive developer portfolio built using Next.js, React, TypeScript, and Tailwind CSS.
 
-First, run the development server:
+## 🚀 Live Demo
+
+Add your deployed Vercel link here:
+
+```bash
+https://your-vercel-link.vercel.app
+```
+
+---
+
+## 👨‍💻 About
+
+This portfolio showcases my skills, projects, certifications, education, and achievements as an Information Technology undergraduate passionate about Software Development, Data Structures & Algorithms, and Artificial Intelligence.
+
+---
+
+## ✨ Features
+
+- Responsive Design
+- Modern UI with Glassmorphism Effects
+- Professional Hero Section
+- Skills Showcase
+- Project Portfolio
+- Education Timeline
+- AWS Certifications
+- Resume Download
+- Contact Information
+- Mobile Friendly Layout
+
+---
+
+## 🛠️ Tech Stack
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- HTML5
+- CSS3
+- Git & GitHub
+
+---
+
+## 📂 Project Structure
+
+```text
+src/
+├── app/
+│   ├── page.tsx
+│   ├── layout.tsx
+│   └── globals.css
+├── public/
+│   ├── shivam.jpg
+│   ├── Shivam_resume.pdf
+│   └── certificates
+```
+
+---
+
+## 📜 Certifications
+
+- AWS Academy Cloud Foundations
+- AWS Academy Machine Learning Foundations
+
+---
+
+## 🎓 Education
+
+**B.Tech – Information Technology**
+
+GL Bajaj Institute of Technology and Management
+
+CGPA: 8.59
+
+---
+
+## 📫 Connect With Me
+
+- Email: singhshivam6417@gmail.com
+- LinkedIn: https://www.linkedin.com/in/rajputshivamsingh18/
+- GitHub: https://github.com/ShivamSingh-gitcode
+- LeetCode: https://leetcode.com/shivam_singh_28/
+
+---
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/ShivamSingh-gitcode/shivam-portfolio.git
+```
+
+Move into the project directory:
+
+```bash
+cd shivam-portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 📄 License
 
-To learn more about Next.js, take a look at the following resources:
+This project is open source and available under the MIT License.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Made with ❤️ by Shivam Singh
