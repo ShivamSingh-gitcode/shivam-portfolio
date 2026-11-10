@@ -30,9 +30,11 @@ export default function Home() {
           </p>
 
           <p className="max-w-3xl mx-auto text-zinc-400 text-lg leading-8 mb-10">
-            Passionate about Data Structures & Algorithms, Artificial
-            Intelligence, and Software Development. Building impactful solutions
-            and continuously improving problem-solving skills.
+            I am a third-year B.Tech student with a strong interest in software development and technology. 
+            I have a foundation in programming, data structures, and algorithms, along with an interest in 
+            developing practical web applications.
+            I enjoy learning new technologies, solving complex problems, and working on projects that 
+            address real-world challenges.
           </p>
 
           <div className="flex flex-wrap justify-center gap-4">
@@ -68,13 +70,20 @@ export default function Home() {
             >
               LeetCode
             </a>
+            <a
+              href="https://www.codechef.com/users/tech_elite"
+              target="_blank"
+              className="px-6 py-3 rounded-full border border-zinc-600 hover:bg-zinc-900 transition"
+            >
+              CodeChef
+            </a>
 
           </div>
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-16">
 
             <div className="bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-5">
-              <h3 className="text-3xl font-bold text-violet-400">100+</h3>
+              <h3 className="text-3xl font-bold text-violet-400">300+</h3>
               <p className="text-zinc-400">Problems Solved</p>
             </div>
 
@@ -84,7 +93,7 @@ export default function Home() {
             </div>
 
             <div className="bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-5">
-              <h3 className="text-3xl font-bold text-pink-400">8.59</h3>
+              <h3 className="text-3xl font-bold text-pink-400">8.23</h3>
               <p className="text-zinc-400">CGPA</p>
             </div>
 
@@ -104,9 +113,9 @@ export default function Home() {
 
         <div className="bg-white/5 backdrop-blur-xl border border-white/10 rounded-3xl p-8">
           <p className="text-zinc-300 leading-8">
-            Second-Year Information Technology student at GL Bajaj Institute of
-            Technology and Management with a CGPA of 8.59. Strong foundation in
-            C++, Python, Data Structures & Algorithms, Operating Systems, and
+            Pre-Final Year B.Tech(Information Technology) student at GL Bajaj Institute of
+            Technology and Management with a CGPA of 8.23. Strong foundation in
+            C++, Python, Data Structures & Algorithms, Operating Systems,DBMS, OOPS and
             Software Development.
           </p>
         </div>
@@ -127,7 +136,6 @@ export default function Home() {
             "Tailwind CSS",
             "Git",
             "GitHub",
-            "MongoDB",
             "MySQL",
             "DSA",
           ].map((skill) => (
@@ -148,13 +156,14 @@ export default function Home() {
         <div className="bg-white/5 backdrop-blur-xl border border-white/10 rounded-3xl p-8">
 
           <h3 className="text-3xl font-bold mb-4">
-            CareerFlow AI
+            KaVach AI
           </h3>
 
           <p className="text-zinc-300 mb-6">
-            AI-powered Resume and Skill Gap Analyzer that evaluates resumes,
-            identifies missing skills, and provides personalized career
-            improvement suggestions.
+            Kavach AI is a real-time scam detection platform that analyzes conversation-level
+            escalation to identify social engineering attacks. It uses Whisper, NLP, TF-IDF, 
+            cosine similarity, and a sequential risk engine to detect manipulation patterns and 
+            generate explainable threat alerts before financial fraud occurs.
           </p>
 
           <div className="flex flex-wrap gap-3">
@@ -162,9 +171,9 @@ export default function Home() {
               "HTML",
               "CSS",
               "JavaScript",
-              "Node.js",
-              "Express.js",
-              "MongoDB",
+              "Python",
+              "OPEn-AI whisper",
+              "Scikit-learn & TF-IDF",
             ].map((tech) => (
               <span
                 key={tech}
@@ -189,7 +198,7 @@ export default function Home() {
               GL Bajaj Institute of Technology and Management
             </h3>
             <p>B.Tech Information Technology</p>
-            <p>CGPA: 8.59</p>
+            <p>CGPA: 8.23</p>
           </div>
 
           <div className="bg-white/5 backdrop-blur-xl border border-white/10 rounded-3xl p-8">
