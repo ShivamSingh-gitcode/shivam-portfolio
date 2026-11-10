@@ -74,7 +74,7 @@ src/
 
 GL Bajaj Institute of Technology and Management
 
-CGPA: 8.59
+CGPA: 8.23
 
 ---
 
@@ -84,6 +84,7 @@ CGPA: 8.59
 - LinkedIn: https://www.linkedin.com/in/rajputshivamsingh18/
 - GitHub: https://github.com/ShivamSingh-gitcode
 - LeetCode: https://leetcode.com/shivam_singh_28/
+- CodeChef: https://www.codechef.com/users/tech_elite
 
 ---
 
